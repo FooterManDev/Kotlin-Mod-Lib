@@ -1,0 +1,10 @@
+modLoader="kotlinforforge"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="kml"
+version="${version}"
+displayName="Kotlin Mod Lib"
+authors="${authors}"
+description='''Provides Developers with useful Kotlin Utilities for their projects.'''
